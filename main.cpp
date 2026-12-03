@@ -1,6 +1,15 @@
 #include <string>
 #include <vector>
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 void count_vowels() {
     std::string text = "prism bridge";
     int vowels = 0;
@@ -11,15 +20,31 @@ void count_vowels() {
     (void)vowels;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int golden_cove();
-extern "C" void frost_harbor();
-extern "C" void radiant_grove();
-extern "C" void clever_haven();
+extern "C" void gentle_lantern();
+extern "C" void serene_signal();
+extern "C" void amber_meadow();
 
 int main() {
+    gcd_triple();
     count_vowels();
-    frost_harbor();
-    radiant_grove();
-    clever_haven();
+    geometric_sum();
+    max_of_two();
+    gentle_lantern();
+    serene_signal();
+    amber_meadow();
     return golden_cove();
 }
