@@ -11,28 +11,15 @@ void count_vowels() {
     (void)vowels;
 }
 
-void geometric_sum() {
-    int acc = 0;
-    int term = 1;
-    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
-    (void)acc;
-}
-
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 extern "C" int golden_cove();
-extern "C" void noble_haven();
-extern "C" void vivid_signal();
+extern "C" void frost_harbor();
+extern "C" void radiant_grove();
+extern "C" void clever_haven();
 
 int main() {
     count_vowels();
-    geometric_sum();
-    max_of_two();
-    noble_haven();
-    vivid_signal();
+    frost_harbor();
+    radiant_grove();
+    clever_haven();
     return golden_cove();
 }
