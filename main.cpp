@@ -11,30 +11,13 @@ void count_vowels() {
     (void)vowels;
 }
 
-void geometric_sum() {
-    int acc = 0;
-    int term = 1;
-    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
-    (void)acc;
-}
-
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 extern "C" int golden_cove();
-extern "C" void subtle_lantern();
-extern "C" void bright_thicket();
-extern "C" void hidden_signal();
+extern "C" void noble_signal();
+extern "C" void lunar_spruce();
 
 int main() {
     count_vowels();
-    geometric_sum();
-    max_of_two();
-    subtle_lantern();
-    bright_thicket();
-    hidden_signal();
+    noble_signal();
+    lunar_spruce();
     return golden_cove();
 }
